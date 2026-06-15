@@ -1,4 +1,3 @@
-````markdown
 # 🏥 Healthify ML – Health Insurance Prediction Model
 
 <p align="center">
@@ -196,4 +195,4 @@ Feel free to use, modify, and extend this project for academic and portfolio dev
 ⭐ If you found this project useful, consider giving it a Star on GitHub!
 
 ```
-```
+
